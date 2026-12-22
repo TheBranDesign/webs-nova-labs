@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 120" width="540" height="120" role="img" aria-label="WEBS NOVA LABS monochrome white logo">
+  <title>WEBS NOVA LABS — Monochrome White</title>
+
+  <g transform="translate(8, 2) scale(0.96)">
+    <ellipse
+      cx="0"
+      cy="0"
+      rx="48"
+      ry="17"
+      transform="translate(57, 61) rotate(-19)"
+      fill="none"
+      stroke="#FFFFFF"
+      stroke-width="2.4"
+      stroke-linecap="round"
+      opacity="0.52"
+    />
+    <path
+      d="M 19 38 L 35.5 82 L 52 40 L 74.5 82 L 92 38"
+      fill="none"
+      stroke="#FFFFFF"
+      stroke-width="11"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M -48 0 A 48 17 0 0 0 48 0"
+      transform="translate(57, 61) rotate(-19)"
+      fill="none"
+      stroke="#FFFFFF"
+      stroke-width="2.6"
+      stroke-linecap="round"
+    />
+    <path
+      d="M 105 18 L 107.1 23.9 L 113 26 L 107.1 28.1 L 105 34 L 102.9 28.1 L 97 26 L 102.9 23.9 Z"
+      fill="#FFFFFF"
+    />
+  </g>
+
+  <text
+    x="136"
+    y="72"
+    font-family="'Space Grotesk', 'Plus Jakarta Sans', 'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+    font-size="35"
+    letter-spacing="0.10em"
+    fill="#FFFFFF"
+  ><tspan font-weight="700">WEBS NOVA</tspan><tspan font-weight="400" opacity="0.82"> LABS</tspan></text>
+</svg>
